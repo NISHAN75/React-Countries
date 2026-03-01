@@ -1,0 +1,15 @@
+.country{
+    border: 2px solid salmon;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 20px;
+    transition: all 0.3s linear;
+}
+.country h1 {
+    margin: 0;
+}
+
+.country-visited{
+    background-color: aquamarine;
+    border-color: aquamarine;
+}
